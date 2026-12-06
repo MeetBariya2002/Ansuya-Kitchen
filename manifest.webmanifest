@@ -1,0 +1,9 @@
+{
+  "name": "Ansuya Cloud Restaurant OS",
+  "short_name": "Ansuya Cloud",
+  "start_url": "/saas-dashboard.html",
+  "display": "standalone",
+  "background_color": "#f5f3ec",
+  "theme_color": "#10251d",
+  "icons": []
+}

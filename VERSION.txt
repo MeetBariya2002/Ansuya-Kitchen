@@ -1,0 +1,4 @@
+Ansuya Cloud Multi-Restaurant SaaS Starter
+Release: 3.2 — Luxury Typography & Motion
+Date: 2026-12-03
+Includes refined Cormorant Garamond + Manrope typography, glassmorphism homepage, responsive entrance/hover animations, reduced-motion accessibility, and restaurant implementation guide.
